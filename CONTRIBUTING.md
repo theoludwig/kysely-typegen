@@ -47,6 +47,7 @@ node --run lint:oxfmt
 
 # Tests
 node --run test
+node --run test:bun
 
 # Build
 node --run build

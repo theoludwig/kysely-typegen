@@ -29,6 +29,6 @@
     "resolveJsonModule": true,
 
     "lib": ["ESNext"],
-    "types": ["@types/node"]
+    "types": ["@types/node", "@types/bun"]
   }
 }

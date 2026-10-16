@@ -36,7 +36,8 @@
     "lint:oxlint": "oxlint .",
     "lint:oxfmt": "oxfmt . --check",
     "oxfmt": "oxfmt .",
-    "test": "node --test",
+    "test": "node --test \"src/_test/*.test.ts\"",
+    "test:bun": "bun test src/_test/bun",
     "build": "tsdown",
     "release": "semantic-release"
   },
@@ -45,6 +46,7 @@
     "@testcontainers/mysql": "12.2.0",
     "@testcontainers/postgresql": "12.2.0",
     "@types/better-sqlite3": "9.6.0",
+    "@types/bun": "1.4.3",
     "@types/node": "26.6.4",
     "@types/pg": "8.23.1",
     "better-sqlite3": "13.0.3",
